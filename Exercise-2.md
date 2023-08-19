@@ -96,12 +96,14 @@ where s.ID NOT IN (select e.StudentID from Enrollments e);
 * List all courses along with the names of students enrolled in each course: Display the course name and the names of students who are enrolled in that course, comma-separated.
 ```sql
 select s.Name, c.Course from Enrollments e 
-right join Students s on s.ID = e.StudentID
-left join Courses c on c.ID = e.CourseID;
+join Students s on s.ID = e.StudentID
+join Courses c on c.ID = e.CourseID;
 ```
 * List all students and the courses they are enrolled in, including students with no enrollments: Similar to the first problem, but also include students who are not enrolled in any course.
 ```sql
-test
+select s.Name, c.Course from Enrollments e 
+right join Students s on s.ID = e.StudentID
+left join Courses c on c.ID = e.CourseID;
 ```
 * Find the course(s) with the maximum number of enrollments and the number of students enrolled: Determine the course(s) with the highest enrollment count and show the course name alongside the enrollment count.
 ```sql
