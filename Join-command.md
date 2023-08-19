@@ -16,6 +16,37 @@
 | 104      | 3       | Product A  | 2        |
 ***
 
+```sql
+-- Create the 'users' table
+CREATE TABLE users (
+    user_id INT PRIMARY KEY,
+    username VARCHAR(50),
+    email VARCHAR(100)
+);
+
+-- Insert mock data into the 'users' table
+INSERT INTO users (user_id, username, email) VALUES
+    (1, 'alice', 'alice@example.com'),
+    (2, 'bob', 'bob@example.com'),
+    (3, 'charlie', 'charlie@example.com');
+
+-- Create the 'orders' table
+CREATE TABLE orders (
+    order_id INT PRIMARY KEY,
+    user_id INT,
+    product VARCHAR(50),
+    quantity INT
+);
+
+-- Insert mock data into the 'orders' table
+INSERT INTO orders (order_id, user_id, product, quantity) VALUES
+    (101, 1, 'Product A', 2),
+    (102, 1, 'Product B', 1),
+    (103, 2, 'Product C', 3),
+    (104, 3, 'Product A', 2);
+
+```
+
 
 ## JOIN Commands Examples
 
