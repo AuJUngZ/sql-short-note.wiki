@@ -125,7 +125,7 @@ output :
 | 2       | bob      | 103      | Product C  | 3        |
 | 3       | charlie  | 104      | Product A  | 2        |
 
-### FULL JOIN
+### SELF JOIN
 
 Retrieve users who have ordered the same product.
 
