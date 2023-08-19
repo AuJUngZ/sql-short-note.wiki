@@ -9,6 +9,7 @@ Welcome to the MySQL ShortNotes and Exercises Wiki, your ultimate resource for l
 ## Contents
 
 1. [Exercise 1](https://github.com/AuJUngZ/sql-short-note/wiki/Exercise-1)
+2. [Exercise 2](https://github.com/AuJUngZ/sql-short-note/wiki/Exercise-2)
 
 
 ## Getting Started with MySQL
