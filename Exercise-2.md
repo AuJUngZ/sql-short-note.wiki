@@ -95,7 +95,9 @@ where s.ID NOT IN (select e.StudentID from Enrollments e);
 ```
 * List all courses along with the names of students enrolled in each course: Display the course name and the names of students who are enrolled in that course, comma-separated.
 ```sql
-test
+select s.Name, c.Course from Enrollments e 
+right join Students s on s.ID = e.StudentID
+left join Courses c on c.ID = e.CourseID;
 ```
 * List all students and the courses they are enrolled in, including students with no enrollments: Similar to the first problem, but also include students who are not enrolled in any course.
 ```sql
