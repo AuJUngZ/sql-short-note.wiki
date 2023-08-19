@@ -126,6 +126,12 @@ select s.Name from Enrollments e
 join Students s on s.ID = e.StudentID
 group by e.StudentID 
 HAVING COUNT(*) > 1;
+
+select s.Name, GROUP_CONCAT(c.Course) as course_name from Enrollments e
+join Students s on s.ID = e.StudentID
+join Courses c on c.ID = e.CourseID 
+group by e.StudentID 
+HAVING COUNT(*) > 1;
 ```
 * List all courses and the students enrolled in each course, ordered by course name: Display the course name and the names of students who are enrolled in that course, ordered by course name.
 ```sql
