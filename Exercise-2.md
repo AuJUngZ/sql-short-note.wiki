@@ -83,7 +83,9 @@ group by(e.CourseID);
 ```
 * List all students who are not enrolled in any course: Retrieve the names of students who are not present in the "Enrollments" table.
 ```sql
-test
+select Name from Students s 
+left join Enrollments e on s.ID = e.StudentID
+where e.CourseID = null;
 ```
 * List all courses along with the names of students enrolled in each course: Display the course name and the names of students who are enrolled in that course, comma-separated.
 ```sql
