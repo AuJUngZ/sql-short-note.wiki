@@ -35,7 +35,8 @@ CREATE TABLE orders (
     order_id INT PRIMARY KEY,
     user_id INT,
     product VARCHAR(50),
-    quantity INT
+    quantity INT,
+    FOREIGN KEY (user_id) REFERENCES users(user_id)
 );
 
 -- Insert mock data into the 'orders' table
@@ -44,7 +45,6 @@ INSERT INTO orders (order_id, user_id, product, quantity) VALUES
     (102, 1, 'Product B', 1),
     (103, 2, 'Product C', 3),
     (104, 3, 'Product A', 2);
-
 ```
 
 
