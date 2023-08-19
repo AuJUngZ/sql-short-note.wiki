@@ -107,7 +107,11 @@ left join Courses c on c.ID = e.CourseID;
 ```
 * Find the course(s) with the maximum number of enrollments and the number of students enrolled: Determine the course(s) with the highest enrollment count and show the course name alongside the enrollment count.
 ```sql
-test
+select COUNT(*) as count, c.Course  from Enrollments e 
+join Courses c on c.ID = e.CourseID
+group by (e.CourseID)
+ORDER by count DESC
+limit 1;
 ```
 * List all students and their enrollment status in each course (enrolled or not enrolled): Display the student's name, course name, and an indicator whether the student is enrolled in the course or not.
 ```sql
