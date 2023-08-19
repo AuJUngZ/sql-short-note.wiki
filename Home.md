@@ -1,6 +1,4 @@
-# Welcome to the MySQL ShortNotes and Exercises Wiki!
-
-![MySQL Logo](https://upload.wikimedia.org/wikipedia/en/thumb/6/62/MySQL.svg/1920px-MySQL.svg.png)
+# Welcome to the MySQL & SQLITE ShortNotes and Exercises Wiki!
 
 ## Introduction
 
