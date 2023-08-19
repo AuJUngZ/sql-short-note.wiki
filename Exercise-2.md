@@ -122,7 +122,8 @@ join Courses c on e.CourseID = c.ID;
 ```
 * List all students who are enrolled in more than one course: Retrieve the names of students who are enrolled in more than one course.
 ```sql
-test
+select * from Enrollments e group by e.StudentID 
+HAVING COUNT(*) > 1;
 ```
 * List all courses and the students enrolled in each course, ordered by course name: Display the course name and the names of students who are enrolled in that course, ordered by course name.
 ```sql
