@@ -142,5 +142,8 @@ order by c.Course;
 ```
 * Find students who are enrolled in the same courses as Bob: Retrieve the names of students who are enrolled in at least one course that Bob is enrolled in.
 ```sql
-test
+select Name from Enrollments e2 
+join Students s on s.ID = e2.StudentID
+where ( SELECT e.CourseID  from Enrollments e join Students s2 on s2.ID = e.StudentID where s2.name = 'Bob') = e2.CourseID 
+AND Name != 'Bob';
 ```
