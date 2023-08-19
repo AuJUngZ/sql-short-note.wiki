@@ -127,7 +127,7 @@ output :
 
 ### FULL JOIN
 
-Retrieve all users and orders, showing NULL where data doesn't match.
+Retrieve users who have ordered the same product.
 
 ```sql
 SELECT u1.username AS user1, u2.username AS user2, o1.product
