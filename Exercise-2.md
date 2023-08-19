@@ -71,7 +71,9 @@ INSERT INTO Enrollments (StudentID, CourseID) VALUES
 ### question for exercise 2
 * List all students and the courses they are enrolled in: Display the student's name alongside the course(s) they are enrolled in, even if a student is not enrolled in any course.
 ```sql
-test
+select s.Name, c.Course  from Students s
+join Enrollments e on s.ID = e.StudentID
+join Courses c on e.CourseID = c.ID;
 ```
 * List all courses and the number of students enrolled in each course: Display the course name and the count of students who are enrolled in that course.
 ```sql
