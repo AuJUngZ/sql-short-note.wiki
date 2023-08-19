@@ -115,7 +115,10 @@ limit 1;
 ```
 * List all students and their enrollment status in each course (enrolled or not enrolled): Display the student's name, course name, and an indicator whether the student is enrolled in the course or not.
 ```sql
-test
+select s.Name,c.Course, CASE WHEN e.StudentID IS NULL THEN 'NOT' ELSE 'YES' END AS status
+from Students s 
+join Enrollments e on e.StudentID = s.ID
+join Courses c on e.CourseID = c.ID;
 ```
 * List all students who are enrolled in more than one course: Retrieve the names of students who are enrolled in more than one course.
 ```sql
