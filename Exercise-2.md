@@ -28,7 +28,7 @@
 ```sql
 -- Create Students table
 CREATE TABLE Students (
-  ID INTEGER PRIMARY KEY,
+  ID INTEGER PRIMARY KEY AUTOINCREMENT,
   Name TEXT NOT NULL
 );
 
