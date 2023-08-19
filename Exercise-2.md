@@ -77,7 +77,9 @@ join Courses c on e.CourseID = c.ID;
 ```
 * List all courses and the number of students enrolled in each course: Display the course name and the count of students who are enrolled in that course.
 ```sql
-test
+select c.Course , COUNT(*) as count from Enrollments e 
+join Courses c on e.CourseID = c.ID 
+group by(e.CourseID);
 ```
 * List all students who are not enrolled in any course: Retrieve the names of students who are not present in the "Enrollments" table.
 ```sql
