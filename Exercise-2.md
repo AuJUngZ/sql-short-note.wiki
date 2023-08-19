@@ -86,6 +86,9 @@ group by(e.CourseID);
 select Name from Students s 
 left join Enrollments e on s.ID = e.StudentID
 where e.CourseID = null;
+
+select s.Name from Students s
+where s.ID NOT IN (select e.StudentID from Enrollments e);
 ```
 * List all courses along with the names of students enrolled in each course: Display the course name and the names of students who are enrolled in that course, comma-separated.
 ```sql
