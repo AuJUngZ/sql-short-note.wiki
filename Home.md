@@ -59,6 +59,6 @@ The information provided in this wiki is for educational purposes only. While ev
 
 ---
 
-**Note**: This wiki is not affiliated with MySQL or any related organization. It is an independent educational resource created to assist learners in understanding and using MySQL effectively.
+**Note**: This wiki is not affiliated with SQLITE or any related organization. It is an independent educational resource created to assist learners in understanding and using MySQL effectively.
 
 *Last updated: August 19, 2023*
