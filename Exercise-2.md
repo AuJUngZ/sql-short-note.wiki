@@ -135,7 +135,10 @@ HAVING COUNT(*) > 1;
 ```
 * List all courses and the students enrolled in each course, ordered by course name: Display the course name and the names of students who are enrolled in that course, ordered by course name.
 ```sql
-test
+select s.Name , c.Course from Enrollments e 
+join Students s on s.ID = e.StudentID
+join Courses c ON c.ID  = e.CourseID
+order by c.Course;
 ```
 * Find students who are enrolled in the same courses as Bob: Retrieve the names of students who are enrolled in at least one course that Bob is enrolled in.
 ```sql
