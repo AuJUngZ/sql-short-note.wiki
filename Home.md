@@ -8,12 +8,8 @@ Welcome to the MySQL ShortNotes and Exercises Wiki, your ultimate resource for l
 
 ## Contents
 
-1. [Getting Started with MySQL](#getting-started-with-mysql)
-2. [Basic SQL Commands](#basic-sql-commands)
-3. [Advanced SQL Queries](#advanced-sql-queries)
-4. [Database Design](#database-design)
-5. [MySQL Functions](#mysql-functions)
-6. [Exercises](#exercises)
+1. [Exercise 1](https://github.com/AuJUngZ/sql-short-note/wiki/Exercise-1)
+
 
 ## Getting Started with MySQL
 
